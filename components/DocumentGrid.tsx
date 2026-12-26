@@ -69,6 +69,7 @@ function DocumentGridContent() {
           owner={document.owner}
           updated={new Date(document.updatedAt).toLocaleDateString()}
           color={colors[index % colors.length]}
+          canDelete
         />
       ))}
     </section>
