@@ -1,0 +1,7 @@
+Ajaia Docs - My First Imported Document
+
+This is a sample document for testing the file upload feature.
+
+I can import text files, edit their content, and save them to MongoDB.
+
+This document was created for the Ajaia assessment.
